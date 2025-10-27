@@ -1,0 +1,68 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+    <div>
+      <label>שם מוצר:</label>
+      <input type="text" formControlName="name" />
+      <div *ngIf="f['name'].touched && f['name'].invalid" class="error-message">
+        <small *ngIf="f['name'].errors?.['required']">שדה חובה</small>
+      </div>
+    </div>
+  
+    <div>
+      <label>מחיר:</label>
+      <input type="number" formControlName="price" />
+      <div *ngIf="f['price'].touched && f['price'].invalid" class="error-message">
+        <small *ngIf="f['price'].errors?.['required']">שדה חובה</small>
+        <small *ngIf="f['price'].errors?.['min']">המחיר חייב להיות גדול מ-0</small>
+      </div>
+    </div>
+  
+    <div>
+      <label>תיאור:</label>
+      <textarea formControlName="Description"></textarea>
+    </div>
+  
+    <div>
+      <label>קטגוריה:</label>
+      <select formControlName="categoryId">
+        <option value="" disabled selected>בחר קטגוריה</option>
+        <option *ngFor="let c of allCategories" [value]="c.id">{{ c.name }}</option>
+      </select>
+      <div *ngIf="f['categoryId'].touched && f['categoryId'].invalid" class="error-message">
+        <small *ngIf="f['categoryId'].errors?.['required']">יש לבחור קטגוריה</small>
+      </div>
+    </div>
+  
+    <div>
+      <label>יצרן:</label>
+      <select formControlName="manufacturerId">
+        <option value="" disabled selected>בחר יצרן</option>
+        <option *ngFor="let m of allManufacturers" [value]="m.id">{{ m.name }}</option>
+      </select>
+      <div *ngIf="f['manufacturerId'].touched && f['manufacturerId'].invalid" class="error-message">
+        <small *ngIf="f['manufacturerId'].errors?.['required']">יש לבחור יצרן</small>
+      </div>
+    </div>
+  
+    <div>
+      <label>סטטוס מוצר:</label>
+      <select formControlName="productStatusId">
+        <option value="" disabled selected>בחר סטטוס מוצר</option>
+        <option *ngFor="let s of allStatuses" [value]="s.id">{{ s.name }}</option>
+      </select>
+      <div *ngIf="f['productStatusId'].touched && f['productStatusId'].invalid" class="error-message">
+        <small *ngIf="f['productStatusId'].errors?.['required']">יש לבחור סטטוס מוצר</small>
+      </div>
+    </div>
+    
+    <div>
+        <label>בחר תמונה:</label>
+        <input type="file" (change)="onFileSelected($event)" accept="image/*" />
+      </div>
+      
+  
+    <button type="submit" [disabled]="form.invalid && submitted">הוסף מוצר</button>
+  
+    <div *ngIf="successMessage" class="success-message">{{ successMessage }}</div>
+    <div *ngIf="errorMessage" class="error-message">{{ errorMessage }}</div>
+  </form>
+  

@@ -1,0 +1,7 @@
+<a [routerLink]="['/product-details', product.id]" class="product-card-link">
+  <div class="product-card" [class.in-cart]="isInCart">
+    <img [src]="'https://localhost:7177/' + product.imagePath" alt="{{product.name}}" class="product-image" />
+    <h4 class="product-name">{{ product.name }}</h4>
+    <p class="product-price">{{ product.price }} ₪</p>
+  </div>
+</a>

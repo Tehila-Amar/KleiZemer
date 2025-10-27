@@ -1,0 +1,68 @@
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\bin\Debug\net8.0\Service.deps.json
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\bin\Debug\net8.0\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\bin\Debug\net8.0\Service.pdb
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\Service.AssemblyInfoInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\Service.AssemblyInfo.cs
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\Service.csproj.CoreCompileInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\refint\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\Service.pdb
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\ref\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\bin\Debug\net8.0\Core.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\bin\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\bin\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\bin\Debug\net8.0\Core.pdb
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\Service.csproj.AssemblyReference.cache
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Service\obj\Debug\net8.0\Service.csproj.Up2Date
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\bin\Debug\net8.0\Service.deps.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\bin\Debug\net8.0\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\bin\Debug\net8.0\Service.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\bin\Debug\net8.0\Core.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\bin\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\bin\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\bin\Debug\net8.0\Core.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\Service.csproj.AssemblyReference.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\Service.AssemblyInfoInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\Service.AssemblyInfo.cs
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\Service.csproj.CoreCompileInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\Service.csproj.Up2Date
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\refint\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\Service.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Service\obj\Debug\net8.0\ref\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\bin\Debug\net8.0\Service.deps.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\bin\Debug\net8.0\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\bin\Debug\net8.0\Service.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\bin\Debug\net8.0\Core.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\bin\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\bin\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\bin\Debug\net8.0\Core.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\Service.csproj.AssemblyReference.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\Service.AssemblyInfoInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\Service.AssemblyInfo.cs
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\Service.csproj.CoreCompileInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\Service.csproj.Up2Date
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\refint\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\Service.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Service\obj\Debug\net8.0\ref\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\bin\Debug\net8.0\Service.deps.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\bin\Debug\net8.0\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\bin\Debug\net8.0\Service.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\bin\Debug\net8.0\Core.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\bin\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\bin\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\bin\Debug\net8.0\Core.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\Service.csproj.AssemblyReference.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\Service.AssemblyInfoInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\Service.AssemblyInfo.cs
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\Service.csproj.CoreCompileInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\Service.csproj.Up2Date
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\refint\Service.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\Service.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Service\obj\Debug\net8.0\ref\Service.dll

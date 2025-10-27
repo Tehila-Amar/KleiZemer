@@ -1,0 +1,12 @@
+export class Product {
+    constructor(
+        public id: number,
+        public name: string,
+        public price: number,
+        public description?: string,
+        public categoryId?: number,
+        public manufacturerId?: number,
+        public productStatusId?: number,
+        public imagePath?: number
+    ) { }
+}

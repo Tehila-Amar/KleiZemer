@@ -1,0 +1,60 @@
+<div class="login-container">
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+      <h2>התחברות</h2>
+  
+      <div class="form-group">
+        <label for="email">אימייל</label>
+        <input
+          id="email"
+          type="email"
+          formControlName="email"
+          [class.invalid]="submitted && f['email'].invalid"
+          placeholder="הכנס אימייל"
+        />
+        @if (submitted && f['email'].errors) {
+          <div class="error-message">
+            @if (f['email'].errors['required']) {
+              <span>שדה אימייל חובה.</span>
+            }
+            @if (f['email'].errors['email']) {
+              <span>כתובת אימייל לא תקינה.</span>
+            }
+          </div>
+        }
+      </div>
+  
+      <div class="form-group">
+        <label for="password">סיסמה</label>
+        <input
+          id="password"
+          type="password"
+          formControlName="password"
+          [class.invalid]="submitted && f['password'].invalid"
+          placeholder="הכנס סיסמה"
+        />
+        @if (submitted && f['password'].errors) {
+          <div class="error-message">
+            @if (f['password'].errors['required']) {
+              <span>שדה סיסמה חובה.</span>
+            }
+            @if (f['password'].errors['minlength']) {
+              <span>לפחות 6 תווים נדרשים.</span>
+            }
+          </div>
+        }
+      </div>
+  
+      <button type="submit" class="btn-submit">התחבר</button>
+      <div class="register-redirect">
+        אין לך עדיין חשבון?
+        <a routerLink="/register">להרשמה</a>
+      </div>
+      
+      @if (errorMessage) {
+        <div class="error-message server-error">
+          {{ errorMessage }}
+        </div>
+      }
+    </form>
+  </div>
+  

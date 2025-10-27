@@ -1,0 +1,57 @@
+<!-- <h2>סל הקניות</h2>
+
+@if (cartItems.length === 0) {
+  <div class="empty-cart">הסל ריק.</div>
+} @else {
+  <div class="cart-items">
+    @for (item of cartItems; track item.productId) {
+      <div class="cart-item">
+        <strong>{{ item.name }}</strong>
+        <div class="controls">
+          <button (click)="cartService.updateQuantity(item.productId, item.quantity - 1)" class="quantity-btn">-</button>
+          <span class="quantity">{{ item.quantity }}</span>
+          <button (click)="cartService.updateQuantity(item.productId, item.quantity + 1)" class="quantity-btn">+</button>
+        </div>
+        <div class="price-details">
+          <p>מחיר ליחידה: {{ item.price | currency:'ILS' }}</p>
+          <p>מחיר כולל: {{ item.price * item.quantity | currency:'ILS' }}</p>
+          <button (click)="removeItem(item)" class="remove-btn">הסר</button>
+        </div>
+  
+      </div>
+    }
+    <button (click)="pay()" class="remove-btn">לתשלום</button>
+  </div>
+  <p class="total">סה"כ לתשלום: {{ getTotal() | currency:'ILS' }}</p>
+} -->
+
+<h2 class="cart-title">סל הקניות</h2>
+
+@if (cartItems.length === 0) {
+  <div class="empty-cart">הסל ריק.</div>
+} @else {
+  <div class="cart-items">
+    @for (item of cartItems; track item.productId) {
+      <div class="cart-item">
+        <div class="item-info">
+          <strong class="item-name">{{ item.name }}</strong>
+          <div class="controls">
+            <button (click)="cartService.updateQuantity(item.productId, item.quantity - 1)" class="quantity-btn">-</button>
+            <span class="quantity">{{ item.quantity }}</span>
+            <button (click)="cartService.updateQuantity(item.productId, item.quantity + 1)" class="quantity-btn">+</button>
+          </div>
+        </div>
+
+        <div class="price-details">
+          <p>מחיר ליחידה: {{ item.price | currency:'ILS' }}</p>
+          <!-- <p>מחיר כולל: {{ item.price * item.quantity | currency:'ILS' }}</p> -->
+        </div>
+
+        <button (click)="removeItem(item)" class="remove-btn">הסר</button>
+      </div>
+    }
+
+    <p class="total">סה"כ לתשלום: {{ getTotal() | currency:'ILS' }}</p>
+    <button (click)="pay()" class="pay-btn">לתשלום</button>
+  </div>
+}

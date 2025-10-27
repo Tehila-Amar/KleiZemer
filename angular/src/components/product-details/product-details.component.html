@@ -1,0 +1,23 @@
+@if (product) {
+  <div class="product-details">
+    <div class="product-container">
+      <div class="product-image-section">
+        <img [src]="'https://localhost:7177/' + product.imagePath" alt="{{product.name}}" class="product-image" />
+      </div>
+      <div class="product-info-section">
+        <h3 class="title">{{ product.name }}</h3>
+        <h4 class="subtitle">{{ product.description}}</h4>
+        <p class="price">{{ product.price }} ₪</p>
+        <div class="meta">
+          <!-- <p>קטגוריה: {{ product.categoryId }}</p>
+          <p>יצרן: {{ product.manufacturerId }}</p> -->
+        </div>
+        <button class="back-button" (click)="goBack()">חזרה</button>
+        <button class="order-button" (click)="addToCart()">הוסף לסל</button>
+        
+      </div>
+    </div>
+  </div>
+} @else {
+  <p class="text-danger">המוצר לא נטען</p>
+}

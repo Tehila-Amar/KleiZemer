@@ -1,0 +1,76 @@
+.product-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  width: auto;          /* רוחב משתנה לפי התוכן */
+  max-width: 300px;     /* רוחב מקסימלי לכרטיס */
+  cursor: pointer;
+  margin: 6px;
+}
+
+.product-card {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+  text-align: center;
+  width: 100%;          /* יתפוס את רוחב ההורה */
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+  max-height: 250px;
+  display: block;
+  border-radius: 4px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  min-width: 250px;     /* שומר שהרוחב לא יקטן מתחת לזה */
+}
+
+.product-name {
+  font-weight: bold;
+  font-size: 1.4rem;
+  margin: 6px 0 4px;
+  color: #000;
+}
+
+.product-description {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.product-price {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #000;
+} 
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  position: relative;
+  transition: background-color 0.3s ease;
+}
+
+.product-card.in-cart {
+  background-color: #f0f9ff; /* תכלת בהיר ונעים */
+  border-color: #a0d2ff;
+}
+
+.in-cart-label {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: #4a90e2; /* כחול עדין */
+  color: white;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.6);
+}

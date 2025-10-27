@@ -1,0 +1,68 @@
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\bin\Debug\net8.0\Data.deps.json
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\bin\Debug\net8.0\Data.runtimeconfig.json
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\bin\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\bin\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\bin\Debug\net8.0\Core.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\bin\Debug\net8.0\Core.pdb
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.csproj.AssemblyReference.cache
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.AssemblyInfoInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.AssemblyInfo.cs
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.csproj.CoreCompileInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.csproj.Up2Date
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\refint\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\Data.genruntimeconfig.cache
+C:\Users\תהילה\Desktop\הנדסאים\c#-and-angular\c#\Data\obj\Debug\net8.0\ref\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\bin\Debug\net8.0\Data.deps.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\bin\Debug\net8.0\Data.runtimeconfig.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\bin\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\bin\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\bin\Debug\net8.0\Core.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\bin\Debug\net8.0\Core.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.csproj.AssemblyReference.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.AssemblyInfoInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.AssemblyInfo.cs
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.csproj.CoreCompileInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.csproj.Up2Date
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\refint\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\Data.genruntimeconfig.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\c#\Data\obj\Debug\net8.0\ref\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\bin\Debug\net8.0\Data.deps.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\bin\Debug\net8.0\Data.runtimeconfig.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\bin\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\bin\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\bin\Debug\net8.0\Core.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\bin\Debug\net8.0\Core.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.csproj.AssemblyReference.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.AssemblyInfoInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.AssemblyInfo.cs
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.csproj.CoreCompileInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.csproj.Up2Date
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\refint\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\Data.genruntimeconfig.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c# - עותק\Data\obj\Debug\net8.0\ref\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\bin\Debug\net8.0\Data.deps.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\bin\Debug\net8.0\Data.runtimeconfig.json
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\bin\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\bin\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\bin\Debug\net8.0\Core.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\bin\Debug\net8.0\Core.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.csproj.AssemblyReference.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.AssemblyInfoInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.AssemblyInfo.cs
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.csproj.CoreCompileInputs.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.csproj.Up2Date
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\refint\Data.dll
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.pdb
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\Data.genruntimeconfig.cache
+C:\Users\תהילה\Desktop\הנדסאים\cSharp-and-angular\‏‏c#\Data\obj\Debug\net8.0\ref\Data.dll

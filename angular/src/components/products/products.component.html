@@ -1,0 +1,51 @@
+<!-- @if (authService.isAdmin()) {
+  <div class="category-actions">
+    <button class="btn-add" (click)="openAddProductForm()">הוסף מוצר חדש</button>
+  </div>
+} -->
+
+<div class="category-bar">
+  @for (c of allCategory; track $index) {
+    <button (click)="byCategory(c.id)">{{ c.name }}</button>
+  }
+</div>
+
+<div class="page-container">
+  <div class="filter-section">
+    <label>מחיר:</label>
+    <ngx-slider [(value)]="minValue" [(highValue)]="maxValue" [options]="sliderOptions"></ngx-slider>
+
+    <label>חברה:</label>
+    <select [(ngModel)]="filterParams.manufacturerId">
+      <option [value]="0">הכל</option>
+      @for (m of allManufacturers; track m.id) {
+        <option [value]="m.id">{{ m.name }}</option>
+      }
+    </select>
+
+    <label>סטטוס:</label>
+    <select [(ngModel)]="filterParams.productStatusId">
+      <option [value]="0">הכל</option>
+      @for (s of allStatuses; track s.id) {
+        <option [value]="s.id">{{ s.name }}</option>
+      }
+    </select>
+
+    <button class="btn-filter" (click)="getFilteredProducts()">סינון</button>
+
+    <label>מיין לפי:</label>
+    <select [(ngModel)]="sortBy" (change)="sortProducts()">
+      <option value="">בחר</option>
+      <option value="priceAsc">מחיר: נמוך לגבוה</option>
+      <option value="priceDesc">מחיר: גבוה לנמוך</option>
+      <option value="nameAsc">שם: מא-ת</option>
+      <option value="nameDesc">שם: מת-א</option>
+    </select>
+  </div>
+
+  <div class="product-grid">
+    @for(p of allProducts; track $index) {
+      <app-product [product]="p" [isInCart]="cartProductIds.includes(p.id)"></app-product>
+    }
+  </div>
+</div>

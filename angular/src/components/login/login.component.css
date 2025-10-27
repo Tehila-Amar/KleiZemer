@@ -1,0 +1,100 @@
+/* login.component.css */
+
+.login-container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px 25px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl;
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #333;
+    font-weight: 600;
+    font-size: 1.8rem;
+  }
+  
+  .form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #444;
+    font-size: 1rem;
+  }
+  
+  input[type="email"],
+  input[type="password"] {
+    padding: 10px 12px;
+    font-size: 1rem;
+    border: 1.8px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.25s ease;
+    outline-offset: 2px;
+  }
+  
+  input[type="email"]:focus,
+  input[type="password"]:focus {
+    border-color: #3f51b5;
+    box-shadow: 0 0 6px rgba(63, 81, 181, 0.3);
+  }
+  
+  input.invalid {
+    border-color: #e53935;
+    background-color: #ffe6e6;
+  }
+  
+  .error-message {
+    margin-top: 6px;
+    color: #e53935;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+  
+  .server-error {
+    margin-top: 18px;
+    background-color: #fdecea;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1.5px solid #e53935;
+    text-align: center;
+    font-weight: 600;
+  }
+  
+  .btn-submit {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #3f51b5;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+  }
+  
+  .btn-submit:hover {
+    background-color: #303f9f;
+  }
+  
+  .btn-submit:active {
+    background-color: #283593;
+  }
+  
+  @media (max-width: 480px) {
+    .login-container {
+      margin: 20px;
+      padding: 20px 15px;
+    }
+  }
+  

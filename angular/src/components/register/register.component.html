@@ -1,0 +1,30 @@
+<div class="register-form">
+  <h2>הרשמה</h2>
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <div>
+      <label>שם מלא</label>
+      <input type="text" formControlName="fullName" />
+      @if (fullName?.invalid && fullName?.touched || submitted && fullName?.invalid) {
+        <div class="error">יש להזין שם מלא (לפחות 3 תווים)</div>
+      }
+    </div>
+
+    <div>
+      <label>אימייל</label>
+      <input type="email" formControlName="email" />
+      @if (email?.invalid && email?.touched || submitted && email?.invalid) {
+        <div class="error">יש להזין אימייל תקני</div>
+      }
+    </div>
+
+    <div>
+      <label>סיסמה</label>
+      <input type="password" formControlName="passwordHash" />
+      @if (passwordHash?.invalid && passwordHash?.touched || submitted && passwordHash?.invalid) {
+        <div class="error">הסיסמה חייבת להכיל לפחות 6 תווים</div>
+      }
+    </div>
+
+    <button type="submit" [disabled]="form.invalid">הרשם</button>
+  </form>
+</div>

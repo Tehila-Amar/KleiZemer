@@ -1,0 +1,81 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161405.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161405.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161414.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161414.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161426.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161426.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161450.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161450.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161456.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161456.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161505.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161505.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161513.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161513.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161539.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161539.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161546.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161546.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161557.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161557.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161620.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161620.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161628.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161628.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161637.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161637.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161701.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161701.png"
+    },
+    {
+      "Id": "C:\\Users\\תהילה\\Desktop\\הנדסאים\\cSharp-and-angular\\‏‏c#\\Api\\wwwroot\\צילום מסך 2025-07-15 161707.png",
+      "PackagePath": "staticwebassets\\צילום מסך 2025-07-15 161707.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Api.props",
+      "PackagePath": "build\\Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Api.props",
+      "PackagePath": "buildMultiTargeting\\Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Api.props",
+      "PackagePath": "buildTransitive\\Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
